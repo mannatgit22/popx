@@ -1,0 +1,136 @@
+.register-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 40px 24px;
+  background-color: #f8f9fa;
+  overflow-y: auto;
+}
+
+.register-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.register-header {
+  margin-bottom: 40px;
+}
+
+.register-header h1 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #333;
+  line-height: 1.2;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  flex: 1;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #7c3aed;
+}
+
+.required {
+  color: #ef4444;
+}
+
+.form-group input {
+  height: 56px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: white;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #7c3aed;
+}
+
+.form-group input::placeholder {
+  color: #9ca3af;
+}
+
+.radio-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 24px;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #333;
+}
+
+.radio-option input[type="radio"] {
+  display: none;
+}
+
+.radio-custom {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #d1d5db;
+  border-radius: 50%;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.radio-option input[type="radio"]:checked + .radio-custom {
+  border-color: #7c3aed;
+  background-color: #7c3aed;
+}
+
+.radio-option input[type="radio"]:checked + .radio-custom::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 8px;
+  height: 8px;
+  background-color: white;
+  border-radius: 50%;
+}
+
+.register-btn {
+  width: 100%;
+  height: 56px;
+  background-color: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 40px;
+  transition: background-color 0.2s ease;
+}
+
+.register-btn:hover {
+  background-color: #6d28d9;
+}
